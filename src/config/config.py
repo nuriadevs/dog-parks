@@ -1,11 +1,11 @@
-
-BASE_COLOR = "#004a82" 
-MALAGA_CENTER = [36.72016, -4.42034]  # Coordenadas de Málaga City 
+BASE_COLOR_PARKS = "#004a82"
+BASE_COLOR_VETS = "#00BFA6"
+BASE_COLOR_HOSPITALS = "#006A4E"
+MALAGA_CENTER = [36.72016, -4.42034]  # Coordenadas de Málaga City
 ZOOM_LEVEL = 13
 GEOJSON_URL = "https://datosabiertos.malaga.eu/recursos/ambiente/parquesCaninos/da_parquesCaninos-4326.geojson"
 
-
-
+VETS_FILE = "src/data/centrosVet.json"
 
 TEXTS = {
     "es": {
@@ -18,7 +18,7 @@ TEXTS = {
         "open_street_view": "Abrir en Street View",
         "name_not_available": "Nombre no disponible",
         "address_not_available": "Dirección no disponible",
-        "info_not_available": "Información no disponible"
+        "info_not_available": "Información no disponible",
     },
     "en": {
         "title_layer": "Dog Parks in Málaga",
@@ -30,7 +30,7 @@ TEXTS = {
         "open_street_view": "Open in Street View",
         "name_not_available": "Name not available",
         "address_not_available": "Address not available",
-        "info_not_available": "Information not available"
+        "info_not_available": "Information not available",
     },
     "de": {
         "title_layer": "Hundeparks in Málaga",
@@ -42,7 +42,7 @@ TEXTS = {
         "open_street_view": "In Street View öffnen",
         "name_not_available": "Name nicht verfügbar",
         "address_not_available": "Adresse nicht verfügbar",
-        "info_not_available": "Information nicht verfügbar"
+        "info_not_available": "Information nicht verfügbar",
     },
     "fr": {
         "title_layer": "Parcs Canins de Málaga",
@@ -54,6 +54,78 @@ TEXTS = {
         "open_street_view": "Ouvrir dans Street View",
         "name_not_available": "Nom non disponible",
         "address_not_available": "Adresse non disponible",
-        "info_not_available": "Informations non disponibles"
-    }
+        "info_not_available": "Informations non disponibles",
+    },
+}
+
+
+TEXTS_VET = {
+    "es": {
+        "name": "Nombre del centro",
+        "type": "Tipo de centro",
+        "address": "Dirección",
+        "postalCode": "Código postal",
+        "phone": "Teléfonos",
+        "phone.type": "Tipo de teléfono",
+        "phone.number": "Número",
+        "website": "Sitio web",
+        "email": "Email",
+        "schedule": "Horario",
+        "daysOpen": "Días de apertura",
+        "googleMapsUrl": "Ver en Google Maps",
+        "phone.type.fijo": "Teléfono fijo",
+        "phone.type.móvil": "Teléfono móvil",
+        "phone.type.urgencias": "Teléfono de urgencias",
+    },
+    "en": {
+        "name": "Center name",
+        "type": "Center type",
+        "address": "Address",
+        "postalCode": "Postal code",
+        "phone": "Phone numbers",
+        "phone.type": "Phone type",
+        "phone.number": "Number",
+        "website": "Website",
+        "email": "Email",
+        "schedule": "Schedule",
+        "daysOpen": "Opening days",
+        "googleMapsUrl": "View on Google Maps",
+        "phone.type.fijo": "Landline",
+        "phone.type.móvil": "Mobile phone",
+        "phone.type.urgencias": "Emergency phone",
+    },
+    "de": {
+        "name": "Name des Zentrums",
+        "type": "Zentrumstyp",
+        "address": "Adresse",
+        "postalCode": "Postleitzahl",
+        "phone": "Telefonnummern",
+        "phone.type": "Telefontyp",
+        "phone.number": "Nummer",
+        "website": "Website",
+        "email": "E-Mail",
+        "schedule": "Öffnungszeiten",
+        "daysOpen": "Öffnungstage",
+        "googleMapsUrl": "In Google Maps anzeigen",
+        "phone.type.fijo": "Festnetz",
+        "phone.type.móvil": "Mobiltelefon",
+        "phone.type.urgencias": "Notfalltelefon",
+    },
+    "fr": {
+        "name": "Nom du centre",
+        "type": "Type de centre",
+        "address": "Adresse",
+        "postalCode": "Code postal",
+        "phone": "Téléphones",
+        "phone.type": "Type de téléphone",
+        "phone.number": "Numéro",
+        "website": "Site web",
+        "email": "Email",
+        "schedule": "Horaires",
+        "daysOpen": "Jours d'ouverture",
+        "googleMapsUrl": "Voir sur Google Maps",
+        "phone.type.fijo": "Téléphone fixe",
+        "phone.type.móvil": "Téléphone mobile",
+        "phone.type.urgencias": "Téléphone d'urgence",
+    },
 }

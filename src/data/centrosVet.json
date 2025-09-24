@@ -1,0 +1,2329 @@
+{
+    "metadata": {
+        "title": "Centros Veterinarios de Málaga Capital con Coordenadas GPS",
+        "source": "Colegio Oficial de Veterinarios de Málaga",
+        "lastUpdated": "2024-09-24",
+        "totalCenters": 76,
+        "contact": {
+            "name": "Colegio Oficial de Veterinarios de Málaga",
+            "address": "Pasaje Esperanto, 1 · 29007 Málaga",
+            "phone": "952391790",
+            "fax": "952391799",
+            "email": "administracion@colegioveterinariosmalaga.es"
+        },
+        "statistics": {
+            "hospitals": 6,
+            "clinics": 70
+        }
+    },
+    "veterinaryCenters": [
+        {
+            "id": 1,
+            "type": "hospital",
+            "name": "Hospital Veterinario Policlínico Málaga",
+            "address": "Calle Gerona, 1, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952226128"
+                },
+                {
+                    "type": "móvil",
+                    "number": "687484586"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "postalCode": "29006",
+            "website": "https://www.veterinaria-malaga.es/es/",
+            "email": "info@veterinaria-malaga.es",
+            "schedule": "10:00 - 20:00 de Lunes a Viernes",
+            "daysOpen": "Lunes a Viernes",
+            "coordinates": {
+                "latitude": 36.7149159,
+                "longitude": -4.4359163
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Gerona+1+29006+Málaga"
+        },
+        {
+            "id": 2,
+            "type": "hospital",
+            "name": "Hospital Veterinario Animales Compañía",
+            "address": "Paso Marítimo Ciudad Melilla, 7, 29016 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952226128"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes 10:30–13:30, 17:30–20:30; Martes 10:30–17:00; Miércoles 10:30–13:30, 17:30–20:30; Jueves 10:30–13:30, 17:30–20:30; Viernes 9:30–15:00; Sábados 10:30–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29016",
+            "coordinates": {
+                "latitude": 36.7157491,
+                "longitude": -4.4127852
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Paso+Marítimo+Ciudad+Melilla+7+29016+Málaga"
+        },
+        {
+            "id": 3,
+            "type": "hospital",
+            "name": "Hospital Veterinario SOS Animal Catycan",
+            "address": "Spengler, 15, 29007 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952317692"
+                },
+                {
+                    "type": "móvil",
+                    "number": "640765965"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://hospitalveterinariomalaga.es/",
+            "email": "hola@sosanimal.es",
+            "schedule": "24 horas de Lunes a Domingos",
+            "daysOpen": "Lunes a Domingos",
+            "postalCode": "29007",
+            "coordinates": {
+                "latitude": 36.7168212,
+                "longitude": -4.4553571
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Spengler+15+29007+Málaga"
+        },
+        {
+            "id": 4,
+            "type": "hospital",
+            "name": "Hospital Veterinario Atabal",
+            "address": "Avenida Lope De Vega, 25, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952300110"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": "649992230"
+                }
+            ],
+            "website": "https://www.hvatabal.com/",
+            "email": "info@hvatabal.com",
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados 11:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7310453,
+                "longitude": -4.469475399999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Lope+De+Vega+25+29010+Málaga"
+        },
+        {
+            "id": 5,
+            "type": "hospital",
+            "name": "Hospital Veterinario Urvemace",
+            "address": "Pinzón, 8, Distrito Centro, 29001 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952221501"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": "952221501"
+                }
+            ],
+            "website": "https://www.urvemace.es/",
+            "email": " contacto.hvurvemace@ivcevidensia.es",
+            "schedule": "24 horas de Lunes a Domingos",
+            "daysOpen": "Lunes a Domingos",
+            "postalCode": "29001",
+            "coordinates": {
+                "latitude": 36.7150801,
+                "longitude": -4.4237373
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Martínez+Campos+15+29001+Málaga"
+        },
+        {
+            "id": 6,
+            "type": "hospital",
+            "name": "Hospital Veterinario Doctor Alonso Martínez",
+            "address": "Teresa Azpiazu y Paul, 3, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951394257"
+                },
+                {
+                    "type": "móvil",
+                    "number": "687484586"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.cveterinariaalonsomartinez.es/",
+            "email": " contacto.hvurvemace@ivcevidensia.es",
+            "schedule": "24 horas de Lunes a Domingos",
+            "daysOpen": "Lunes a Domingos",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6940591,
+                "longitude": -4.4430163
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Teresa+Azpiazu+y+Paul+3+29004+Málaga"
+        },
+        {
+            "id": 7,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Centro",
+            "address": "Conde Duque Olivares, 5, 29002 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952317343"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–17:00; Sábados 10:30–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29002",
+            "coordinates": {
+                "latitude": 36.7144528,
+                "longitude": -4.4279654
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Conde+Duque+Olivares+5+29002+Málaga"
+        },
+        {
+            "id": 8,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Álamos",
+            "address": "Álamos, 43, 29012 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952212216"
+                },
+                {
+                    "type": "móvil",
+                    "number": "691125165"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes: 10:00 - 13:30 17:30 - 21:00 Sábadoss: 11:30 - 13:30",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29012",
+            "coordinates": {
+                "latitude": 36.7234099,
+                "longitude": -4.4186208
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Álamos+43+29012+Málaga"
+        },
+        {
+            "id": 9,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Don Pato",
+            "address": "Camino Del Pato, 2 - Local 4, 29002 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952245240"
+                },
+                {
+                    "type": "móvil",
+                    "number": "618082029"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 17:00–20:00; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29002",
+            "coordinates": {
+                "latitude": 36.6915681,
+                "longitude": -4.4503242
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Camino+Del+Pato+2+29002+Málaga"
+        },
+        {
+            "id": 10,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Jardín De Málaga",
+            "address": "Alcalde Joaquín Quiles, 19, 29014 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952652657"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 12:00–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29014",
+            "coordinates": {
+                "latitude": 36.7500264,
+                "longitude": -4.4185348
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Alcalde+Joaquín+Quiles+19+29014+Málaga"
+        },
+        {
+            "id": 11,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Jábega",
+            "address": "Eduardo Carvajal, 9, 29007 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952356823"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:30–13:00, 17:30–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29007",
+            "coordinates": {
+                "latitude": 36.715914,
+                "longitude": -4.4418751
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Eduardo+Carvajal+9+29007+Málaga"
+        },
+        {
+            "id": 12,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Cristo De La Epidemia",
+            "address": "Gordón, 15, 29013 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952266949"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes y Martes 9:30–14:00, 17:00–20:00; Miércoles a Viernes 9:30–13:30, 17:00–20:00; Sábados 11:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29013",
+            "coordinates": {
+                "latitude": 36.7292336,
+                "longitude": -4.416070299999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Gordón+15+29013+Málaga"
+        },
+        {
+            "id": 13,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Jardines Del Romeral",
+            "address": "Antígona, 15 - Bajo, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952288612"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Jueves 10:30–13:30, 17:00–20:00; Viernes 10:30–13:30, 17:00–19:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7226944,
+                "longitude": -4.4759557
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Antígona+15+29010+Málaga"
+        },
+        {
+            "id": 14,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Pedregalejo",
+            "address": "Geranios, 9, 29017 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952297099"
+                },
+                {
+                    "type": "móvil",
+                    "number": "634777873"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.clinicaveterinariapedregalejo.com/",
+            "email": "veterinariapedregalejo@gmail.com",
+            "schedule": "Lunes a Viernes 10:00–13:30, 17:00–20:30; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29017",
+            "coordinates": {
+                "latitude": 36.72298079999999,
+                "longitude": -4.3703118
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Geranios+9+29017+Málaga"
+        },
+        {
+            "id": 15,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Pinos Del Limonar",
+            "address": "La Era, 26 - Bloque 2 - Local 2, 29016 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952603224"
+                },
+                {
+                    "type": "móvil",
+                    "number": "653495464"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://vetpinosdellimonar.es/",
+            "email": "veterinariapinosdellimonar@gmail.com",
+            "schedule": "Lunes a Viernes 10:30–14:00, 17:30–20:00; Sábados 11:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29016",
+            "coordinates": {
+                "latitude": 36.7250886,
+                "longitude": -4.4002069
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/La+Era+26+29016+Málaga"
+        },
+        {
+            "id": 16,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Rafael Polo",
+            "address": "Pasaje Begoña, 5, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952281696"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 17:00–21:00; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7236228,
+                "longitude": -4.4376918
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Pasaje+Begoña+5+29010+Málaga"
+        },
+        {
+            "id": 17,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Suárez",
+            "address": "López Blanco, 3, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952281697"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://clinicaveterinariasuarez.es/",
+            "email": null,
+            "schedule": "Lunes a Jueves 10:00–13:30, 17:00–20:00; Viernes 10:00–13:30, 17:00–19:30; Sábados 11:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7266111,
+                "longitude": -4.4378658
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/López+Blanco+3+29010+Málaga"
+        },
+        {
+            "id": 18,
+            "type": "clinic",
+            "name": "Clínica Veterinaria González y Galacho",
+            "address": "Gutemberg, 8 - Bajo 3, 29016 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952212941"
+                },
+                {
+                    "type": "móvil",
+                    "number": "661217682"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://galachoveterinarios.com/encuentranos/clinica-veterinaria-gutenberg-dr-galacho/",
+            "email": "recepcion@galacho.com",
+            "schedule": "Lunes a Jueves 10:00–18:00; Viernes 10:00–15:30; Sábados 10:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29016",
+            "coordinates": {
+                "latitude": 36.7203638,
+                "longitude": -4.4057049
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Gutemberg+8+29016+Málaga"
+        },
+        {
+            "id": 19,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Echevarría",
+            "address": "Bolivia, 286 - Local Izquierda, 29017 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952202502"
+                },
+                {
+                    "type": "móvil",
+                    "number": "637214451"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "http://clinicaveterinariaechevarria.es/",
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–17:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29017",
+            "coordinates": {
+                "latitude": 36.7178196,
+                "longitude": -4.425557
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Bolivia+286+29017+Málaga"
+        },
+        {
+            "id": 20,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Miraflores Del Palo",
+            "address": "Francisco Guillón, 11, 29017 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952290588"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 09:00–14:00, 17:00–19:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29017",
+            "coordinates": {
+                "latitude": 36.7260904,
+                "longitude": -4.3603267
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Francisco+Guillón+11+29017+Málaga"
+        },
+        {
+            "id": 21,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Teatinos",
+            "address": "Franz Kafka, 7 - Bloque 5 - Local 19-2, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952641551"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes y Jueves 10:00–16:30; Martes, Miércoles y Viernes 10:00–15:30; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7164875,
+                "longitude": -4.462405899999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Franz+Kafka+7+29010+Málaga"
+        },
+        {
+            "id": 22,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Los Montes",
+            "address": "Emilio Thuiller, 3, 29014 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952258996"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://clinicalosmontes.es/",
+            "email": "hola@clinicalosmontes.es",
+            "schedule": "Lunes, Martes, Jueves y Viernes 10:30–17:00; Miércoles 16:00–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29014",
+            "coordinates": {
+                "latitude": 36.7425876,
+                "longitude": -4.4225531
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Emilio+Thuiller+3+29014+Málaga"
+        },
+        {
+            "id": 23,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Uno Más",
+            "address": "Plaza Aparejador Federico Bermúdez, 3 - B, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951248663"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://clinicaveterinariaunomas.com/",
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados 10:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7210851,
+                "longitude": -4.4402509
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Plaza+Aparejador+Federico+Bermúdez+3+29010+Málaga"
+        },
+        {
+            "id": 24,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Malaka",
+            "address": "Plaza José Bergamín, 7, 29007 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952612816"
+                },
+                {
+                    "type": "móvil",
+                    "number": "619571884"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://clinicaveterinariamalaka.es/index-2.html",
+            "email": "cvmalaka@hotmail.com",
+            "schedule": "Lunes, Miércoles y Viernes 10:00–14:00; Martes y Jueves 10:30–13:30, 17:30–20:30; Sábados 10:30–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29007",
+            "coordinates": {
+                "latitude": 36.7198871,
+                "longitude": -4.4557367
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Plaza+José+Bergamín+7+29007+Málaga"
+        },
+        {
+            "id": 25,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Baños del Carmen",
+            "address": "Bolivia, 41, 29017 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951717223"
+                },
+                {
+                    "type": "móvil",
+                    "number": "648586312"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://veterinariobanosdelcarmen.es/",
+            "email": "veterinariobanosdelcarmen@gmail.com",
+            "schedule": "Lunes a Viernes 10:00–14:30, 17:00–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29017",
+            "coordinates": {
+                "latitude": 36.7217856,
+                "longitude": -4.3757293
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Bolivia+41+29017+Málaga"
+        },
+        {
+            "id": 26,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Jardín Botánico",
+            "address": "Avenida Jane Bowles, 5 - Esquina Alejandro Puskin, 29011 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952092235"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes y Martes 10:30–13:30, 17:30–20:30; Miércoles a Viernes 10:30–17:30; Sábados 11:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29011",
+            "coordinates": {
+                "latitude": 36.7475445,
+                "longitude": -4.4261991
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Jane+Bowles+5+29011+Málaga"
+        },
+        {
+            "id": 27,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Luis Millán",
+            "address": "Avenida Jacinto Benavente, 9, 29014 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951881613"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 18:30–20:30; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29014",
+            "coordinates": {
+                "latitude": 36.7492647,
+                "longitude": -4.4241323
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Jacinto+Benavente+9+29014+Málaga"
+        },
+        {
+            "id": 28,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Doctor Rafael Díez",
+            "address": "Plaza Reyna Manescau 1 local 3, 29002 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952363401"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 09:00–13:30, 17:00–20:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29002",
+            "coordinates": {
+                "latitude": 36.7055425,
+                "longitude": -4.4345658
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Pintor+Enrique+Simonet+11+29002+Málaga"
+        },
+        {
+            "id": 29,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Otiñano & Rivas",
+            "address": "Avda.Moliere, 11 - Local 4, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952242538"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:30–13:30, 17:30–20:30; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6897739,
+                "longitude": -4.455470399999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Moliere+11+29004+Málaga"
+        },
+        {
+            "id": 30,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Vet & Vet",
+            "address": "Avenida Juan Luis Borges, 12, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952616363"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": "952221501"
+                }
+            ],
+            "website": "https://www.vetyvet.com/",
+            "email": "info@vetyvet.com",
+            "schedule": "Lunes a Viernes 09:30–13:30, 17:30–20:30; Sábados 11:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7226027,
+                "longitude": -4.467102
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Juan+Luis+Borges+12+29010+Málaga"
+        },
+        {
+            "id": 31,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Vickycan",
+            "address": "Alfredo Catalani - Local 3, 29003 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952330027"
+                },
+                {
+                    "type": "móvil",
+                    "number": "601379502"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.vickycan.com/",
+            "email": "info@vickycan.com",
+            "schedule": "Lunes a Jueves 10:15–13:00, 17:15–20:00; Viernes 17:15–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29003",
+            "coordinates": {
+                "latitude": 36.7026118,
+                "longitude": -4.4414468
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Alfredo+Catalani+29003+Málaga"
+        },
+        {
+            "id": 32,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Aracavia",
+            "address": "Saint Exupery, 10, 29007 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951243897"
+                },
+                {
+                    "type": "móvil",
+                    "number": "688999123"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.aracavia.es/",
+            "email": "info@aracavia.es",
+            "schedule": "Lunes a Viernes 10:00–18:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29007",
+            "coordinates": {
+                "latitude": 36.7164066,
+                "longitude": -4.4554236
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Saint+Exupery+10+29007+Málaga"
+        },
+        {
+            "id": 33,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Málaga",
+            "address": "Diderot, 28 - Edificio Milenio - Bajo, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951434803"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.clinicaveterinariamalaga.org/",
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–18:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6932568,
+                "longitude": -4.471687999999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Diderot+28+29004+Málaga"
+        },
+        {
+            "id": 34,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Kissa",
+            "address": "Avenida de Velázquez, 97, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951431024"
+                },
+                {
+                    "type": "móvil",
+                    "number": "695700204"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://kissaveterinarios.es/",
+            "email": "kissaveterinarios@hotmail.com",
+            "schedule": "Lunes a Viernes 09:00–21:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6921367,
+                "longitude": -4.4548659
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+de+Velázquez+97+29004+Málaga"
+        },
+        {
+            "id": 35,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Zoovet",
+            "address": "Aristófanes, 18 - Local 1, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951767615"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://veterinariazoovet.com/",
+            "email": "info@veterinariazoovet.com",
+            "schedule": "Lunes a Viernes 10:00–14:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7193534,
+                "longitude": -4.4825423
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Aristófanes+18+29010+Málaga"
+        },
+        {
+            "id": 36,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Canitas",
+            "address": "Avenida Rosaleda, 26, 29008 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951089384"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://canitasveterinaria.com/",
+            "email": null,
+            "schedule": "Martes a Sábados 09:00–21:00; Lunes y Domingo cerrado",
+            "daysOpen": "Martes a Sábados",
+            "postalCode": "29008",
+            "coordinates": {
+                "latitude": 36.7260265,
+                "longitude": -4.4254275
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Rosaleda+26+29008+Málaga"
+        },
+        {
+            "id": 37,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Kivet Málaga Nostrum",
+            "address": "Palencia, 5 - Ctro.Comercial Málaga Nostrum, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951386544"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.kivet.com/clinicas-veterinarias-en-malaga/",
+            "email": "clinicamalaga@clinicanimal.vet",
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.684236,
+                "longitude": -4.471165
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Palencia+5+29004+Málaga"
+        },
+        {
+            "id": 38,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Love My Pet",
+            "address": "Arenal, 11, 29016 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952915411"
+                },
+                {
+                    "type": "móvil",
+                    "number": "695159601"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://vetlovemypet.com/",
+            "email": "clínicaveterinarialovemypet@gmail.com",
+            "schedule": "Lunes a Jueves 12:00–20:00; Viernes 12:00–18:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29016",
+            "coordinates": {
+                "latitude": 36.7190909,
+                "longitude": -4.409516
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Arenal+11+29016+Málaga"
+        },
+        {
+            "id": 39,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Lametones",
+            "address": "Poeta Aurora de Albornoz, 3, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951541435"
+                },
+                {
+                    "type": "móvil",
+                    "number": "611154399"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Jueves 10:00–20:00; Viernes 10:00–14:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.725316,
+                "longitude": -4.4763685
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Poeta+Aurora+de+Albornoz+3+29010+Málaga"
+        },
+        {
+            "id": 40,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Canitas Veterinaria",
+            "address": "Avenida Velázquez, 98 - C.Com. Carrefour Los Patios, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951038294"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://canitasveterinaria.com/",
+            "email": null,
+            "schedule": "Lunes a Sábados 10:00–21:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6922325,
+                "longitude": -4.455794399999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Velázquez+98+29004+Málaga"
+        },
+        {
+            "id": 41,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Serval",
+            "address": "Camino de los Prados, 21, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": null
+                },
+                {
+                    "type": "móvil",
+                    "number": "646539935"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://veterinarioexoticosmalaga.es/",
+            "email": "info@veterinarioexoticosmalaga.es",
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.698913,
+                "longitude": -4.472144999999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Camino+de+los+Prados+21+29006+Málaga"
+        },
+        {
+            "id": 42,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Cuidados Veterinarios Costa del Sol",
+            "address": "Martínez de la Rosa, 114, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951254375"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.hospitalveterinariocostadelsol.es/",
+            "email": "hospitalveterinariocostadelsol@gmail.com",
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7279387,
+                "longitude": -4.4426007
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Martínez+de+la+Rosa+114+29010+Málaga"
+        },
+        {
+            "id": 43,
+            "type": "clinic",
+            "name": "Clínica Veterinaria D'Vet",
+            "address": "C/ Río Guadalmellato, 3, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951152910"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 16:00–19:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.7126718,
+                "longitude": -4.4514122
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Río+Guadalmellato+3+29006+Málaga"
+        },
+        {
+            "id": 44,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Limonar",
+            "address": "Paseo de Sancha, 60 Loc. 8, 29016 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951702335"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes, Miércoles y Viernes 10:00–14:00, 17:00–20:00; Martes y Jueves 10:00–20:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29016",
+            "coordinates": {
+                "latitude": 36.7225054,
+                "longitude": -4.3986943
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Paseo+de+Sancha+60+29016+Málaga"
+        },
+        {
+            "id": 45,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Velázquez",
+            "address": "Av. de Velázquez, 5, 29003 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951918516"
+                },
+                {
+                    "type": "móvil",
+                    "number": "645126969"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.veterinariovelazquezmalaga.com/",
+            "email": "veterinariovelazquez@gmail.com⁣⁣⁣⁣",
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29003",
+            "coordinates": {
+                "latitude": 36.7001189,
+                "longitude": -4.445002100000001
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+de+Velázquez+5+29003+Málaga"
+        },
+        {
+            "id": 46,
+            "type": "clinic",
+            "name": "Clínica  Veterinaria Casa De Campo",
+            "address": "Miguel Moya, 13 - Bajo, 29017 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952202715"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:30, 17:30–20:30; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29017",
+            "coordinates": {
+                "latitude": 36.7204425,
+                "longitude": -4.3601394
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Miguel+Moya+13+29017+Málaga"
+        },
+        {
+            "id": 47,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Cerrado de Calderón",
+            "address": "Rodeo, 4 - Edificio Multicentro - Local 34, 29018 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952297083"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": null,
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29018",
+            "coordinates": {
+                "latitude": 36.7260502,
+                "longitude": -4.382143399999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Rodeo+4+29018+Málaga"
+        },
+        {
+            "id": 48,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Animalandia",
+            "address": "Alozaina, 23, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952340317"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes, Miércoles y Viernes 9:30–13:30; Martes y Jueves 9:30–13:30, 17:00–20:00; Sábados 10:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.7095546,
+                "longitude": -4.4493882
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Alozaina+23+29006+Málaga"
+        },
+        {
+            "id": 49,
+            "type": "clinic",
+            "name": "Animalia Consultorio Veterinario",
+            "address": "  10, 29007 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952613012"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes, Miércoles a Viernes 10:00–14:00; Martes 10:00–14:00, 17:30–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29007",
+            "coordinates": {
+                "latitude": 36.7173864,
+                "longitude": -4.4384568
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Plaza+Diego+Vázquez+Otero+10+29007+Málaga"
+        },
+        {
+            "id": 50,
+            "type": "clinic",
+            "name": "Clínica Veterinaria La Roca",
+            "address": "Poetisa Catalina Larripa Rodríguez, 4 - Local 2, 29011 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952610880"
+                },
+                {
+                    "type": "móvil",
+                    "number": "661217632"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://galachoveterinarios.com/encuentranos/clinica-veterinaria-la-roca/",
+            "email": "laroca@galacho.com",
+            "schedule": "Lunes a Viernes 10:00–18:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29011",
+            "coordinates": {
+                "latitude": 36.7327503,
+                "longitude": -4.4323541
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Poetisa+Catalina+Larripa+Rodríguez+4+29011+Málaga"
+        },
+        {
+            "id": 51,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Esperanto",
+            "address": "Huéscar, 34, 29007 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952397598"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:30–13:30; Sábados 11:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29007",
+            "coordinates": {
+                "latitude": 36.7186949,
+                "longitude": -4.4342033
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Huéscar+34+29007+Málaga"
+        },
+        {
+            "id": 52,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Santa Rosa",
+            "address": "Avenida Santa Rosa de Lima, 22 - Bloque 1 - Lc. 5, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952353535"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes 12:00–14:00; Martes, Jueves y Viernes 10:30–13:00; Miércoles, Sábados y Domingo cerrado",
+            "daysOpen": "Lunes, Martes, Jueves y Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7197154,
+                "longitude": -4.4498878
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Santa+Rosa+de+Lima+22+29010+Málaga"
+        },
+        {
+            "id": 53,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Parque Del Sur",
+            "address": "Avenida Las Postas, 9 - Local 28, 29014 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952653557"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes y Miércoles 10:30–18:30; Martes, Jueves y Viernes 10:30–15:30; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29014",
+            "coordinates": {
+                "latitude": 36.7379448,
+                "longitude": -4.4208004
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Las+Postas+9+29014+Málaga"
+        },
+        {
+            "id": 54,
+            "type": "clinic",
+            "name": "Clínica Veterinaria El Perro Andaluz",
+            "address": "General Ibáñez, 49, 29013 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952266653"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:30–14:00, 17:00–20:00; Sábados 10:30–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29013",
+            "coordinates": {
+                "latitude": 36.7333692,
+                "longitude": -4.4144085
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/General+Ibáñez+49+29013+Málaga"
+        },
+        {
+            "id": 55,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Jardín de la Abadía",
+            "address": "Calle Río Rocío, 1, 29002 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952320443"
+                },
+                {
+                    "type": "móvil",
+                    "number": "654334750 / 614134934"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.clinicaveterinariajardindelaabadia.es/",
+            "email": "veterinariajardindelaabadia@gmail.com",
+            "schedule": "Lunes a Viernes 10:00–20:00; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29002",
+            "coordinates": {
+                "latitude": 36.70544599999999,
+                "longitude": -4.4360438
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Río+Rocío+1+29002+Málaga"
+        },
+        {
+            "id": 56,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Clinyvet",
+            "address": "La Regente,10 - Local 8, 29009 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952103320"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:30, 17:00–20:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29009",
+            "coordinates": {
+                "latitude": 36.7259514,
+                "longitude": -4.4281745
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/La+Regente+10+29009+Málaga"
+        },
+        {
+            "id": 57,
+            "type": "clinic",
+            "name": "Clínica Veterinaria La Paz",
+            "address": "Doña María Manrique, 6 - Bajo, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952237163"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://galachoveterinarios.com/encuentranos/clinica-veterinaria-la-paz/",
+            "email": "cv_lapaz@hotmail.com",
+            "schedule": "Lunes a Viernes 10:00–13:30, 17:00–20:00; Sábados 10:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6960498,
+                "longitude": -4.4490302
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Doña+María+Manrique+6+29004+Málaga"
+        },
+        {
+            "id": 58,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Andrés Romero",
+            "address": "Salzillo, 6, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952082675"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": null,
+            "daysOpen": null,
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6976583,
+                "longitude": -4.4554284
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Salzillo+6+29004+Málaga"
+        },
+        {
+            "id": 59,
+            "type": "clinic",
+            "name": "Centro Veterinario Carlinda",
+            "address": "Padre Martín, 43 - Bajo, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952212023"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–19:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.72984659999999,
+                "longitude": -4.450390500000001
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Padre+Martín+43+29010+Málaga"
+        },
+        {
+            "id": 60,
+            "type": "clinic",
+            "name": "Centro Veterinario África",
+            "address": "Avenida Juan XXIII, 38, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952317557"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:00, 16:00–19:30; Sábados 10:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.7085243,
+                "longitude": -4.443590299999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Juan+XXIII+38+29006+Málaga"
+        },
+        {
+            "id": 61,
+            "type": "clinic",
+            "name": "Clínica Veterinaria La Unión",
+            "address": "Amarguillo, 7, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952333788"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://galachoveterinarios.com/encuentranos/clinica-veterinaria-la-union/",
+            "email": "launion@galacho.com",
+            "schedule": "Lunes a Viernes 10:00–22:00; Sábados 10:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.7100274,
+                "longitude": -4.4433398
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Amarguillo+7+29006+Málaga"
+        },
+        {
+            "id": 62,
+            "type": "clinic",
+            "name": "Clínica Veterinaria La Plaza",
+            "address": "Plaza Monseñor Bocanegra, 6, 29011 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952271120"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:30, 17:00–20:00; Sábados 11:00–13:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29011",
+            "coordinates": {
+                "latitude": 36.73033300000001,
+                "longitude": -4.439992
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Plaza+Monseñor+Bocanegra+6+29011+Málaga"
+        },
+        {
+            "id": 63,
+            "type": "clinic",
+            "name": "Consultorio Veterinario Acuario Tropical",
+            "address": "Avenida Juan XXIII, 32, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952354129"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 17:00–20:30; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.7080252,
+                "longitude": -4.4432651
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Juan+XXIII+32+29006+Málaga"
+        },
+        {
+            "id": 64,
+            "type": "clinic",
+            "name": "Centro Veterinario Doctora Bueno",
+            "address": "Emilio Prados, 8, 29003 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951118378"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:30–13:30, 17:15–20:00; Sábados 11:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29003",
+            "coordinates": {
+                "latitude": 36.698261,
+                "longitude": -4.444545499999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Emilio+Prados+8+29003+Málaga"
+        },
+        {
+            "id": 65,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Godino",
+            "address": "Niño de Gloria, 3 - Bloque 13 - Local 5, 29003 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951384138"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:00, 17:00–20:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29003",
+            "coordinates": {
+                "latitude": 36.7003272,
+                "longitude": -4.449349199999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Niño+de+Gloria+3+29003+Málaga"
+        },
+        {
+            "id": 66,
+            "type": "clinic",
+            "name": "Centro Veterinario Clinyvet",
+            "address": "Avenida Málaga Oloroso, 10, 29014 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952261218"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Miércoles y Viernes 10:00–13:00, 17:00–19:00; Jueves 10:00–13:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29014",
+            "coordinates": {
+                "latitude": 36.7464032,
+                "longitude": -4.418487499999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Avenida+Málaga+Oloroso+10+29014+Málaga"
+        },
+        {
+            "id": 67,
+            "type": "clinic",
+            "name": "Centro Veterinario Guau & Miau",
+            "address": "Camino De Los Guindos, 9, 29004 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951153011"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:30, 17:30–20:00; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29004",
+            "coordinates": {
+                "latitude": 36.6937352,
+                "longitude": -4.4505273
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Camino+De+Los+Guindos+9+29004+Málaga"
+        },
+        {
+            "id": 68,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Anglada",
+            "address": "Don Juán De Austria, 43, 29009 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952395023"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–13:45; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29009",
+            "coordinates": {
+                "latitude": 36.7264928,
+                "longitude": -4.4287843
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Don+Juán+De+Austria+43+29009+Málaga"
+        },
+        {
+            "id": 69,
+            "type": "clinic",
+            "name": "Centro Veterinario Como El Perro Y El Gato",
+            "address": "Camino Castillejos, 5 - Local 4, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952617963"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://comoelperroyelgato.net/",
+            "email": "veterinaria@comoelperroyelgato.net",
+            "schedule": "Lunes a Jueves 10:00–13:30, 17:00–20:00; Viernes 10:00–13:30; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7251439,
+                "longitude": -4.445133999999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Camino+Castillejos+5+29010+Málaga"
+        },
+        {
+            "id": 70,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Rocío",
+            "address": "Pasaje Horacio Lengo, 2 - Bajo, 29006 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951256302"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes 10:00–18:00; Martes a Viernes 10:00–15:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29006",
+            "coordinates": {
+                "latitude": 36.7142222,
+                "longitude": -4.4399589
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Pasaje+Horacio+Lengo+2+29006+Málaga"
+        },
+        {
+            "id": 71,
+            "type": "clinic",
+            "name": "Centro Veterinario Todo Mascota",
+            "address": "Joaquín Gaztambide, 7-B, 29011 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952284163"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 17:30–20:30; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29011",
+            "coordinates": {
+                "latitude": 36.7464022,
+                "longitude": -4.4252303
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Joaquín+Gaztambide+7+29011+Málaga"
+        },
+        {
+            "id": 72,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Solivet Veterinarios",
+            "address": "José María González Ruiz, 7 - Local 4, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "952066295"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Jueves 10:00–13:30, 17:00–19:00; Viernes 10:00–13:30; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.7231986,
+                "longitude": -4.4898549
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/José+María+González+Ruiz+7+29010+Málaga"
+        },
+        {
+            "id": 73,
+            "type": "clinic",
+            "name": "Centro Veterinario Alma",
+            "address": "Doctor Miguel Díaz Recio, 32, 29010 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951777915"
+                },
+                {
+                    "type": "móvil",
+                    "number": null
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes, Miércoles y Viernes 10:00–14:00; Martes y Jueves 10:00–17:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29010",
+            "coordinates": {
+                "latitude": 36.721809,
+                "longitude": -4.4648976
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Doctor+Miguel+Díaz+Recio+32+29010+Málaga"
+        },
+        {
+            "id": 74,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Jungle Vets",
+            "address": "Emilio Thuiller, 98, 29014 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": null
+                },
+                {
+                    "type": "móvil",
+                    "number": "676769280"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": null,
+            "email": null,
+            "schedule": "Lunes a Viernes 10:00–14:00, 17:30–20:30; Sábados 10:00–14:00; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29014",
+            "coordinates": {
+                "latitude": 36.7468525,
+                "longitude": -4.421640399999999
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Emilio+Thuiller+98+29014+Málaga"
+        },
+        {
+            "id": 75,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Tu Veterinario En Casa",
+            "address": "Duque de Rivas, 29, 29013 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951638412"
+                },
+                {
+                    "type": "móvil",
+                    "number": "681346389"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://www.tuveterinarioencasa.com/",
+            "email": "info@tuveterinarioencasa.com",
+            "schedule": "Lunes a Viernes 10:00–18:00; Sábados y Domingo cerrado",
+            "daysOpen": "Lunes a Viernes",
+            "postalCode": "29013",
+            "coordinates": {
+                "latitude": 36.72903489999999,
+                "longitude": -4.4245694
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Duque+de+Rivas+29+29013+Málaga"
+        },
+        {
+            "id": 76,
+            "type": "clinic",
+            "name": "Clínica Veterinaria Ivet",
+            "address": "Camino Suárez, 41, 29011 Málaga",
+            "phone": [
+                {
+                    "type": "fijo",
+                    "number": "951993477"
+                },
+                {
+                    "type": "móvil",
+                    "number": "654085761"
+                },
+                {
+                    "type": "urgencias",
+                    "number": null
+                }
+            ],
+            "website": "https://clinicaivet.com/",
+            "email": "clinicaivetmalaga@gmail.com​",
+            "schedule": "Lunes a Jueves 10:00–13:30, 16:30–20:00; Viernes 10:00–14:00, 15:00–18:00; Sábados 10:00–13:30; Domingo cerrado",
+            "daysOpen": "Lunes a Sábados",
+            "postalCode": "29011",
+            "coordinates": {
+                "latitude": 36.7273222,
+                "longitude": -4.4381887
+            },
+            "googleMapsUrl": "https://www.google.com/maps/search/Camino+Suárez+41+29011+Málaga"
+        }
+    ],
+    "typeDistribution": {
+        "hospital": 6,
+        "clinic": 70
+    },
+    "searchFilters": {
+        "byType": [
+            "hospital",
+            "clinic"
+        ],
+        "byPostalCode": [
+            "29001",
+            "29002",
+            "29003",
+            "29004",
+            "29006",
+            "29007",
+            "29008",
+            "29009",
+            "29010",
+            "29011",
+            "29012",
+            "29013",
+            "29014",
+            "29016",
+            "29017",
+            "29018"
+        ]
+    }
+}
