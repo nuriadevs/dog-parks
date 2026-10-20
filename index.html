@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explora mapas de parques caninos en cuatro idiomas: español, inglés, francés y alemán."
+    />
+    <title>Dog Parks Explorer | Mapas caninos</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #18332b;
+        --muted: #61736b;
+        --green: #0097b2;
+        --green-dark: #00758a;
+        --cream: #f5f7f1;
+        --card: #ffffff;
+        --line: #e1e8df;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        color: var(--ink);
+        background: var(--cream);
+        line-height: 1.6;
+      }
+      .hero {
+        padding: 64px 24px 52px;
+        color: #fff;
+        background: linear-gradient(135deg, #00758a, #0097b2);
+      }
+      .wrap {
+        width: min(1060px, 100% - 40px);
+        margin: 0 auto;
+      }
+      .eyebrow {
+        display: inline-block;
+        margin-bottom: 14px;
+        padding: 5px 11px;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 999px;
+        font-size: 0.82rem;
+        letter-spacing: 0.04em;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(2.2rem, 5vw, 3.8rem);
+        line-height: 1.08;
+      }
+      .hero p {
+        max-width: 660px;
+        margin: 18px 0 0;
+        color: #e8f2eb;
+        font-size: 1.1rem;
+      }
+      main {
+        padding: 42px 0 64px;
+      }
+      .section-head {
+        margin-bottom: 22px;
+      }
+      h2 {
+        margin: 0 0 6px;
+        font-size: 1.65rem;
+      }
+      .section-head p,
+      .note {
+        margin: 0;
+        color: var(--muted);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        min-height: 220px;
+        padding: 24px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: var(--card);
+        box-shadow: 0 8px 24px rgba(24, 51, 43, 0.05);
+      }
+      .language {
+        color: var(--green);
+        font-size: 0.82rem;
+        font-weight: 750;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .card h3 {
+        margin: 8px 0 7px;
+        font-size: 1.35rem;
+      }
+      .card p {
+        margin: 0 0 22px;
+        color: var(--muted);
+      }
+      .link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        align-self: flex-start;
+        margin-top: auto;
+        padding: 10px 15px;
+        border-radius: 10px;
+        background: var(--green);
+        color: #fff;
+        font-weight: 650;
+        text-decoration: none;
+      }
+      .link:hover,
+      .link:focus-visible {
+        background: var(--green-dark);
+      }
+      .link:focus-visible {
+        outline: 3px solid #a9d6b8;
+        outline-offset: 3px;
+      }
+      .note {
+        margin-top: 24px;
+        font-size: 0.93rem;
+      }
+      footer {
+        padding: 22px 0;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      footer a {
+        color: var(--green);
+      }
+      @media (max-width: 640px) {
+        .hero {
+          padding: 48px 0 40px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          min-height: 190px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Proyecto de datos · Mapas interactivos</span>
+        <h1>Dog Parks Explorer</h1>
+        <p>
+          Descubre los parques caninos en mapas interactivos. Elige tu idioma
+          para explorar el mapa.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section aria-labelledby="maps-title">
+        <div class="section-head">
+          <h2 id="maps-title">Elige tu idioma</h2>
+          <p>Selecciona una versión para abrir el mapa correspondiente.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <span class="language">Español · ES</span>
+            <h3>Mapa en español</h3>
+            <p>Consulta el mapa de parques caninos en español.</p>
+            <a class="link" href="output/parqueCanino_es.html"
+              >Explorar mapa <span aria-hidden="true">→</span></a
+            >
+          </article>
+
+          <article class="card">
+            <span class="language">English · EN</span>
+            <h3>Map in English</h3>
+            <p>Explore the dog parks map in English.</p>
+            <a class="link" href="output/parqueCanino_en.html"
+              >Explore map <span aria-hidden="true">→</span></a
+            >
+          </article>
+
+          <article class="card">
+            <span class="language">Français · FR</span>
+            <h3>Carte en français</h3>
+            <p>Explorez la carte des parcs canins en français.</p>
+            <a class="link" href="output/parqueCanino_fr.html"
+              >Voir la carte <span aria-hidden="true">→</span></a
+            >
+          </article>
+
+          <article class="card">
+            <span class="language">Deutsch · DE</span>
+            <h3>Karte auf Deutsch</h3>
+            <p>Entdecke die Hundewiesen auf der Karte auf Deutsch.</p>
+            <a class="link" href="output/parqueCanino_de.html"
+              >Karte ansehen <span aria-hidden="true">→</span></a
+            >
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        Proyecto <strong>Dog Parks Explorer</strong> ·
+        <a href="https://github.com/nuriadevs/dog-parks"
+          >Ver repositorio en GitHub</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>
